@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "frameworkRepo": "bentrd/GambonanzaMods",
-  "generatedAt": "2026-11-29T13:30:53.726Z",
+  "generatedAt": "2026-11-29T21:49:15.494Z",
   "count": 74,
   "releases": {
     "framework": {
@@ -330,7 +330,7 @@
       },
       "downloads": 97,
       "stars": 5,
-      "repoPushedAt": "2026-11-29T03:47:38Z",
+      "repoPushedAt": "2026-11-29T13:30:55Z",
       "license": "MIT",
       "archived": false
     },
@@ -596,7 +596,7 @@
       },
       "downloads": 41,
       "stars": 5,
-      "repoPushedAt": "2026-11-29T03:47:38Z",
+      "repoPushedAt": "2026-11-29T13:30:55Z",
       "license": "MIT",
       "archived": false
     },
@@ -966,7 +966,7 @@
       },
       "downloads": 102,
       "stars": 5,
-      "repoPushedAt": "2026-11-29T03:47:38Z",
+      "repoPushedAt": "2026-11-29T13:30:55Z",
       "license": "MIT",
       "archived": false
     },
@@ -1277,7 +1277,7 @@
       },
       "downloads": 109,
       "stars": 5,
-      "repoPushedAt": "2026-11-29T03:47:38Z",
+      "repoPushedAt": "2026-11-29T13:30:55Z",
       "license": "MIT",
       "archived": false
     },
@@ -1861,7 +1861,7 @@
       },
       "downloads": 73,
       "stars": 5,
-      "repoPushedAt": "2026-11-29T03:47:38Z",
+      "repoPushedAt": "2026-11-29T13:30:55Z",
       "license": "MIT",
       "archived": false
     },
@@ -2125,7 +2125,7 @@
       },
       "downloads": 60,
       "stars": 5,
-      "repoPushedAt": "2026-11-29T03:47:38Z",
+      "repoPushedAt": "2026-11-29T13:30:55Z",
       "license": "MIT",
       "archived": false
     },
@@ -3064,7 +3064,7 @@
       },
       "downloads": 66,
       "stars": 5,
-      "repoPushedAt": "2026-11-29T03:47:38Z",
+      "repoPushedAt": "2026-11-29T13:30:55Z",
       "license": "MIT",
       "archived": false
     },
@@ -3251,7 +3251,7 @@
       },
       "downloads": 9,
       "stars": 5,
-      "repoPushedAt": "2026-11-29T03:47:38Z",
+      "repoPushedAt": "2026-11-29T13:30:55Z",
       "license": "MIT",
       "archived": false
     },
@@ -3399,7 +3399,7 @@
         "manifestVersion": "1.1.0",
         "manifestAuthor": "Minty"
       },
-      "downloads": 33,
+      "downloads": 34,
       "stars": 0,
       "repoPushedAt": "2026-11-28T03:57:28Z",
       "license": "MIT",
@@ -3898,7 +3898,7 @@
       ],
       "submittedBy": "sanchezvilla101512-hue",
       "addedAt": "2026-09-12",
-      "downloads": 544,
+      "downloads": 545,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
