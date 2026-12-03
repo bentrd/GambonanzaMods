@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "frameworkRepo": "bentrd/GambonanzaMods",
-  "generatedAt": "2026-12-02T04:38:20.602Z",
+  "generatedAt": "2026-12-03T05:12:15.651Z",
   "count": 74,
   "releases": {
     "framework": {
@@ -178,7 +178,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 36,
+      "downloads": 37,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -330,7 +330,7 @@
       },
       "downloads": 102,
       "stars": 5,
-      "repoPushedAt": "2026-12-01T15:05:20Z",
+      "repoPushedAt": "2026-12-02T04:38:21Z",
       "license": "MIT",
       "archived": false
     },
@@ -515,7 +515,7 @@
         "manifestVersion": "0.0.8",
         "manifestAuthor": "Ben"
       },
-      "downloads": 29,
+      "downloads": 31,
       "stars": 0,
       "repoPushedAt": "2026-10-02T21:23:57Z",
       "license": "MIT",
@@ -596,7 +596,7 @@
       },
       "downloads": 41,
       "stars": 5,
-      "repoPushedAt": "2026-12-01T15:05:20Z",
+      "repoPushedAt": "2026-12-02T04:38:21Z",
       "license": "MIT",
       "archived": false
     },
@@ -923,7 +923,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 14,
+      "downloads": 15,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -964,9 +964,9 @@
         "manifestVersion": "1.2.0",
         "manifestAuthor": "nikaakaa"
       },
-      "downloads": 106,
+      "downloads": 107,
       "stars": 5,
-      "repoPushedAt": "2026-12-01T15:05:20Z",
+      "repoPushedAt": "2026-12-02T04:38:21Z",
       "license": "MIT",
       "archived": false
     },
@@ -1275,9 +1275,9 @@
         "manifestVersion": "1.4.1",
         "manifestAuthor": "Ben"
       },
-      "downloads": 111,
+      "downloads": 113,
       "stars": 5,
-      "repoPushedAt": "2026-12-01T15:05:20Z",
+      "repoPushedAt": "2026-12-02T04:38:21Z",
       "license": "MIT",
       "archived": false
     },
@@ -1328,7 +1328,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "Minty"
       },
-      "downloads": 20,
+      "downloads": 21,
       "stars": 0,
       "repoPushedAt": "2026-12-01T14:10:27Z",
       "license": "MIT",
@@ -1861,7 +1861,7 @@
       },
       "downloads": 73,
       "stars": 5,
-      "repoPushedAt": "2026-12-01T15:05:20Z",
+      "repoPushedAt": "2026-12-02T04:38:21Z",
       "license": "MIT",
       "archived": false
     },
@@ -2125,7 +2125,7 @@
       },
       "downloads": 60,
       "stars": 5,
-      "repoPushedAt": "2026-12-01T15:05:20Z",
+      "repoPushedAt": "2026-12-02T04:38:21Z",
       "license": "MIT",
       "archived": false
     },
@@ -3064,7 +3064,7 @@
       },
       "downloads": 66,
       "stars": 5,
-      "repoPushedAt": "2026-12-01T15:05:20Z",
+      "repoPushedAt": "2026-12-02T04:38:21Z",
       "license": "MIT",
       "archived": false
     },
@@ -3251,7 +3251,7 @@
       },
       "downloads": 9,
       "stars": 5,
-      "repoPushedAt": "2026-12-01T15:05:20Z",
+      "repoPushedAt": "2026-12-02T04:38:21Z",
       "license": "MIT",
       "archived": false
     },
@@ -3898,7 +3898,7 @@
       ],
       "submittedBy": "sanchezvilla101512-hue",
       "addedAt": "2026-09-12",
-      "downloads": 561,
+      "downloads": 567,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -3938,7 +3938,7 @@
       "description": "This is a collection of every gambit mod from the Gambit PWR_PACK repo as of 9/1/2026, As well as the Gambit API and Better Collection mods for compatibility and presentation (Thanks Ben <3)",
       "submittedBy": "Agent15",
       "addedAt": "2026-09-02",
-      "downloads": 743,
+      "downloads": 747,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -4008,7 +4008,7 @@
       "description": "The complete Halloween expansion of Gambonanza, all in one modpack.\nIncludes contributions from:\n\nFRO_PWR\n- Zombie's Gambit\n- Headless Horseman's Gambit\n- Vampire's Gambit\n- Frankenstein's Gambit\n- Possession's Gambit\n- Back-stabber's Gambit\n- Doot's Gambit\n- Spider's Gambit\n- Skeleton's Gambit\n- Transylvania's Gambit\n- Slimer Hikarul\n- Drakula Botezzaro\n- Xenomorph Tal\n- HAL Mechagnus\n- GamBOOnanza Title\n- GamBOOnanza Tiles\n- Halloween Blood/Pumpkin Pieces\n- Point A Manager\n\nMinty:\n- Paranormal Activity's Gambit\n- Majora's Moon\n- W. D. Gaster\n- Grim Reaper\n- Kev Broclick Unblue\n- Mechagnus Untext\n\nMediumKey\n- Guardian Jawby\n\nBen\n- Gambit Creation API\n- The whole mod manager lol",
       "submittedBy": "Agent15",
       "addedAt": "2026-10-13",
-      "downloads": 324,
+      "downloads": 327,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -4030,7 +4030,7 @@
       "description": "No one's tried making a modpack with a resource pack in it yet. I want to test to confirm that it works",
       "submittedBy": "Agent15",
       "addedAt": "2026-10-13",
-      "downloads": 122,
+      "downloads": 124,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -4053,7 +4053,7 @@
       ],
       "submittedBy": "bentrd",
       "addedAt": "2026-08-17",
-      "downloads": 208,
+      "downloads": 209,
       "installable": true,
       "unreviewed": [],
       "reviewed": true
@@ -4077,7 +4077,7 @@
       "description": "6 custom gambits themed around the road with varying abilities. Many of these involve taking advantage of FRO_PWR's PointAMngr.",
       "submittedBy": "Craftyman6",
       "addedAt": "2026-08-27",
-      "downloads": 381,
+      "downloads": 385,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
