@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "frameworkRepo": "bentrd/GambonanzaMods",
-  "generatedAt": "2026-12-08T16:51:42.055Z",
+  "generatedAt": "2026-12-09T02:43:32.463Z",
   "count": 74,
   "releases": {
     "framework": {
@@ -330,7 +330,7 @@
       },
       "downloads": 103,
       "stars": 6,
-      "repoPushedAt": "2026-12-08T05:08:40Z",
+      "repoPushedAt": "2026-12-08T16:51:43Z",
       "license": "MIT",
       "archived": false
     },
@@ -596,7 +596,7 @@
       },
       "downloads": 42,
       "stars": 6,
-      "repoPushedAt": "2026-12-08T05:08:40Z",
+      "repoPushedAt": "2026-12-08T16:51:43Z",
       "license": "MIT",
       "archived": false
     },
@@ -966,7 +966,7 @@
       },
       "downloads": 110,
       "stars": 6,
-      "repoPushedAt": "2026-12-08T05:08:40Z",
+      "repoPushedAt": "2026-12-08T16:51:43Z",
       "license": "MIT",
       "archived": false
     },
@@ -1277,7 +1277,7 @@
       },
       "downloads": 116,
       "stars": 6,
-      "repoPushedAt": "2026-12-08T05:08:40Z",
+      "repoPushedAt": "2026-12-08T16:51:43Z",
       "license": "MIT",
       "archived": false
     },
@@ -1861,7 +1861,7 @@
       },
       "downloads": 74,
       "stars": 6,
-      "repoPushedAt": "2026-12-08T05:08:40Z",
+      "repoPushedAt": "2026-12-08T16:51:43Z",
       "license": "MIT",
       "archived": false
     },
@@ -2125,7 +2125,7 @@
       },
       "downloads": 60,
       "stars": 6,
-      "repoPushedAt": "2026-12-08T05:08:40Z",
+      "repoPushedAt": "2026-12-08T16:51:43Z",
       "license": "MIT",
       "archived": false
     },
@@ -3064,7 +3064,7 @@
       },
       "downloads": 67,
       "stars": 6,
-      "repoPushedAt": "2026-12-08T05:08:40Z",
+      "repoPushedAt": "2026-12-08T16:51:43Z",
       "license": "MIT",
       "archived": false
     },
@@ -3251,7 +3251,7 @@
       },
       "downloads": 9,
       "stars": 6,
-      "repoPushedAt": "2026-12-08T05:08:40Z",
+      "repoPushedAt": "2026-12-08T16:51:43Z",
       "license": "MIT",
       "archived": false
     },
