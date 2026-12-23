@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "frameworkRepo": "bentrd/GambonanzaMods",
-  "generatedAt": "2026-12-22T23:16:43.902Z",
+  "generatedAt": "2026-12-23T03:26:13.860Z",
   "count": 74,
   "releases": {
     "framework": {
@@ -330,7 +330,7 @@
       },
       "downloads": 106,
       "stars": 6,
-      "repoPushedAt": "2026-12-22T18:01:16Z",
+      "repoPushedAt": "2026-12-22T23:16:45Z",
       "license": "MIT",
       "archived": false
     },
@@ -594,9 +594,9 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "Ben"
       },
-      "downloads": 44,
+      "downloads": 45,
       "stars": 6,
-      "repoPushedAt": "2026-12-22T18:01:16Z",
+      "repoPushedAt": "2026-12-22T23:16:45Z",
       "license": "MIT",
       "archived": false
     },
@@ -964,9 +964,9 @@
         "manifestVersion": "1.2.0",
         "manifestAuthor": "nikaakaa"
       },
-      "downloads": 113,
+      "downloads": 114,
       "stars": 6,
-      "repoPushedAt": "2026-12-22T18:01:16Z",
+      "repoPushedAt": "2026-12-22T23:16:45Z",
       "license": "MIT",
       "archived": false
     },
@@ -1277,7 +1277,7 @@
       },
       "downloads": 120,
       "stars": 6,
-      "repoPushedAt": "2026-12-22T18:01:16Z",
+      "repoPushedAt": "2026-12-22T23:16:45Z",
       "license": "MIT",
       "archived": false
     },
@@ -1861,7 +1861,7 @@
       },
       "downloads": 76,
       "stars": 6,
-      "repoPushedAt": "2026-12-22T18:01:16Z",
+      "repoPushedAt": "2026-12-22T23:16:45Z",
       "license": "MIT",
       "archived": false
     },
@@ -2125,7 +2125,7 @@
       },
       "downloads": 60,
       "stars": 6,
-      "repoPushedAt": "2026-12-22T18:01:16Z",
+      "repoPushedAt": "2026-12-22T23:16:45Z",
       "license": "MIT",
       "archived": false
     },
@@ -3064,7 +3064,7 @@
       },
       "downloads": 68,
       "stars": 6,
-      "repoPushedAt": "2026-12-22T18:01:16Z",
+      "repoPushedAt": "2026-12-22T23:16:45Z",
       "license": "MIT",
       "archived": false
     },
@@ -3251,7 +3251,7 @@
       },
       "downloads": 9,
       "stars": 6,
-      "repoPushedAt": "2026-12-22T18:01:16Z",
+      "repoPushedAt": "2026-12-22T23:16:45Z",
       "license": "MIT",
       "archived": false
     },
@@ -3898,7 +3898,7 @@
       ],
       "submittedBy": "sanchezvilla101512-hue",
       "addedAt": "2026-09-12",
-      "downloads": 590,
+      "downloads": 591,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -4053,7 +4053,7 @@
       ],
       "submittedBy": "bentrd",
       "addedAt": "2026-08-17",
-      "downloads": 219,
+      "downloads": 220,
       "installable": true,
       "unreviewed": [],
       "reviewed": true
@@ -4338,7 +4338,7 @@
           "sha256": "3ff10640a9833b941a5d786ee97c77b21e4aeeb02aa709da850b943f8bca27c2"
         }
       },
-      "downloads": 9
+      "downloads": 10
     },
     {
       "id": "kat-chess-pieces",
