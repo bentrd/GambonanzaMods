@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "frameworkRepo": "bentrd/GambonanzaMods",
-  "generatedAt": "2026-12-28T09:56:29.875Z",
+  "generatedAt": "2026-12-28T20:53:38.490Z",
   "count": 74,
   "releases": {
     "framework": {
@@ -178,7 +178,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 40,
+      "downloads": 41,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -232,7 +232,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 18,
+      "downloads": 19,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -330,7 +330,7 @@
       },
       "downloads": 108,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T01:19:24Z",
+      "repoPushedAt": "2026-12-28T09:56:31Z",
       "license": "MIT",
       "archived": false
     },
@@ -596,7 +596,7 @@
       },
       "downloads": 46,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T01:19:24Z",
+      "repoPushedAt": "2026-12-28T09:56:31Z",
       "license": "MIT",
       "archived": false
     },
@@ -753,7 +753,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 17,
+      "downloads": 18,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -966,7 +966,7 @@
       },
       "downloads": 117,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T01:19:24Z",
+      "repoPushedAt": "2026-12-28T09:56:31Z",
       "license": "MIT",
       "archived": false
     },
@@ -1234,7 +1234,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 12,
+      "downloads": 13,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -1275,9 +1275,9 @@
         "manifestVersion": "1.4.1",
         "manifestAuthor": "Ben"
       },
-      "downloads": 122,
+      "downloads": 123,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T01:19:24Z",
+      "repoPushedAt": "2026-12-28T09:56:31Z",
       "license": "MIT",
       "archived": false
     },
@@ -1541,7 +1541,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 13,
+      "downloads": 14,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -1861,7 +1861,7 @@
       },
       "downloads": 77,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T01:19:24Z",
+      "repoPushedAt": "2026-12-28T09:56:31Z",
       "license": "MIT",
       "archived": false
     },
@@ -1898,7 +1898,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "Minty"
       },
-      "downloads": 15,
+      "downloads": 16,
       "stars": 0,
       "repoPushedAt": "2026-12-01T14:10:27Z",
       "license": "MIT",
@@ -2082,7 +2082,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "Minty"
       },
-      "downloads": 15,
+      "downloads": 16,
       "stars": 0,
       "repoPushedAt": "2026-12-01T14:10:27Z",
       "license": "MIT",
@@ -2125,7 +2125,7 @@
       },
       "downloads": 60,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T01:19:24Z",
+      "repoPushedAt": "2026-12-28T09:56:31Z",
       "license": "MIT",
       "archived": false
     },
@@ -2392,7 +2392,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "Minty"
       },
-      "downloads": 13,
+      "downloads": 14,
       "stars": 0,
       "repoPushedAt": "2026-12-01T14:10:27Z",
       "license": "MIT",
@@ -2538,7 +2538,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 13,
+      "downloads": 14,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -2846,7 +2846,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 14,
+      "downloads": 15,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -3009,7 +3009,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 15,
+      "downloads": 16,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -3064,7 +3064,7 @@
       },
       "downloads": 69,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T01:19:24Z",
+      "repoPushedAt": "2026-12-28T09:56:31Z",
       "license": "MIT",
       "archived": false
     },
@@ -3251,7 +3251,7 @@
       },
       "downloads": 10,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T01:19:24Z",
+      "repoPushedAt": "2026-12-28T09:56:31Z",
       "license": "MIT",
       "archived": false
     },
@@ -3561,7 +3561,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 18,
+      "downloads": 19,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -3723,7 +3723,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 14,
+      "downloads": 15,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -3869,7 +3869,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 13,
+      "downloads": 14,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -3898,7 +3898,7 @@
       ],
       "submittedBy": "sanchezvilla101512-hue",
       "addedAt": "2026-09-12",
-      "downloads": 609,
+      "downloads": 611,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -3938,7 +3938,7 @@
       "description": "This is a collection of every gambit mod from the Gambit PWR_PACK repo as of 9/1/2026, As well as the Gambit API and Better Collection mods for compatibility and presentation (Thanks Ben <3)",
       "submittedBy": "Agent15",
       "addedAt": "2026-09-02",
-      "downloads": 795,
+      "downloads": 797,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -4008,7 +4008,7 @@
       "description": "The complete Halloween expansion of Gambonanza, all in one modpack.\nIncludes contributions from:\n\nFRO_PWR\n- Zombie's Gambit\n- Headless Horseman's Gambit\n- Vampire's Gambit\n- Frankenstein's Gambit\n- Possession's Gambit\n- Back-stabber's Gambit\n- Doot's Gambit\n- Spider's Gambit\n- Skeleton's Gambit\n- Transylvania's Gambit\n- Slimer Hikarul\n- Drakula Botezzaro\n- Xenomorph Tal\n- HAL Mechagnus\n- GamBOOnanza Title\n- GamBOOnanza Tiles\n- Halloween Blood/Pumpkin Pieces\n- Point A Manager\n\nMinty:\n- Paranormal Activity's Gambit\n- Majora's Moon\n- W. D. Gaster\n- Grim Reaper\n- Kev Broclick Unblue\n- Mechagnus Untext\n\nMediumKey\n- Guardian Jawby\n\nBen\n- Gambit Creation API\n- The whole mod manager lol",
       "submittedBy": "Agent15",
       "addedAt": "2026-10-13",
-      "downloads": 352,
+      "downloads": 367,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -4030,7 +4030,7 @@
       "description": "No one's tried making a modpack with a resource pack in it yet. I want to test to confirm that it works",
       "submittedBy": "Agent15",
       "addedAt": "2026-10-13",
-      "downloads": 135,
+      "downloads": 136,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -4077,7 +4077,7 @@
       "description": "6 custom gambits themed around the road with varying abilities. Many of these involve taking advantage of FRO_PWR's PointAMngr.",
       "submittedBy": "Craftyman6",
       "addedAt": "2026-08-27",
-      "downloads": 408,
+      "downloads": 410,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -4146,7 +4146,7 @@
           "sha256": "8981994e3ee73a7617001d093104c4e077c3ef6ea7509cb8c4bd543ec247c52e"
         }
       },
-      "downloads": 12
+      "downloads": 13
     },
     {
       "id": "gamboonanza-tiles",
@@ -4178,7 +4178,7 @@
           "sha256": "275738dc34ac91acf2a6aa13b444f74929c0f2ccabdd20cab491628f6916c18a"
         }
       },
-      "downloads": 9
+      "downloads": 10
     },
     {
       "id": "gamboonanza-title",
@@ -4211,7 +4211,7 @@
           "sha256": "9053a8d5b701e1af1cf61bbdd02f8e41e96063e2e777e7c42a861852e812c111"
         }
       },
-      "downloads": 7
+      "downloads": 8
     },
     {
       "id": "grim-reaper",
@@ -4434,7 +4434,7 @@
           "sha256": "f1b0aeb7fa557d0d68dac0a0c0fd8fc4c82540e4509aae97635e79e2fc93df1f"
         }
       },
-      "downloads": 4
+      "downloads": 5
     },
     {
       "id": "slimer-hikarul",
@@ -4498,7 +4498,7 @@
           "sha256": "63c7e0ce33f1b3d736e4b885e4c7c8086ce20ea2eb02f67d125d95a2e622eaf4"
         }
       },
-      "downloads": 8
+      "downloads": 9
     },
     {
       "id": "xenomorph-tal",
