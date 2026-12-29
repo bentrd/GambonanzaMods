@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "frameworkRepo": "bentrd/GambonanzaMods",
-  "generatedAt": "2026-12-28T20:53:38.490Z",
+  "generatedAt": "2026-12-29T03:46:06.059Z",
   "count": 74,
   "releases": {
     "framework": {
@@ -178,7 +178,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 41,
+      "downloads": 42,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -232,7 +232,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 19,
+      "downloads": 20,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -287,7 +287,7 @@
         "manifestVersion": "1.0.1",
         "manifestAuthor": "Ben"
       },
-      "downloads": 24,
+      "downloads": 25,
       "stars": 0,
       "repoPushedAt": "2026-10-02T21:23:57Z",
       "license": "MIT",
@@ -330,7 +330,7 @@
       },
       "downloads": 108,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T09:56:31Z",
+      "repoPushedAt": "2026-12-28T20:53:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -381,7 +381,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 37,
+      "downloads": 38,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -433,7 +433,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 28,
+      "downloads": 29,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -594,9 +594,9 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "Ben"
       },
-      "downloads": 46,
+      "downloads": 47,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T09:56:31Z",
+      "repoPushedAt": "2026-12-28T20:53:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -753,7 +753,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 18,
+      "downloads": 19,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -966,7 +966,7 @@
       },
       "downloads": 117,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T09:56:31Z",
+      "repoPushedAt": "2026-12-28T20:53:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -1181,7 +1181,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 36,
+      "downloads": 38,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -1234,7 +1234,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 13,
+      "downloads": 15,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -1275,9 +1275,9 @@
         "manifestVersion": "1.4.1",
         "manifestAuthor": "Ben"
       },
-      "downloads": 123,
+      "downloads": 124,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T09:56:31Z",
+      "repoPushedAt": "2026-12-28T20:53:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -1381,7 +1381,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 39,
+      "downloads": 40,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -1434,7 +1434,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 22,
+      "downloads": 23,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -1541,7 +1541,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 14,
+      "downloads": 15,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -1595,7 +1595,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 17,
+      "downloads": 18,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -1861,7 +1861,7 @@
       },
       "downloads": 77,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T09:56:31Z",
+      "repoPushedAt": "2026-12-28T20:53:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -2125,7 +2125,7 @@
       },
       "downloads": 60,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T09:56:31Z",
+      "repoPushedAt": "2026-12-28T20:53:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -2177,7 +2177,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 8,
+      "downloads": 9,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -2284,7 +2284,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 13,
+      "downloads": 14,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -3064,7 +3064,7 @@
       },
       "downloads": 69,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T09:56:31Z",
+      "repoPushedAt": "2026-12-28T20:53:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -3251,7 +3251,7 @@
       },
       "downloads": 10,
       "stars": 6,
-      "repoPushedAt": "2026-12-28T09:56:31Z",
+      "repoPushedAt": "2026-12-28T20:53:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -3869,7 +3869,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 14,
+      "downloads": 15,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -3898,7 +3898,7 @@
       ],
       "submittedBy": "sanchezvilla101512-hue",
       "addedAt": "2026-09-12",
-      "downloads": 611,
+      "downloads": 615,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -3938,7 +3938,7 @@
       "description": "This is a collection of every gambit mod from the Gambit PWR_PACK repo as of 9/1/2026, As well as the Gambit API and Better Collection mods for compatibility and presentation (Thanks Ben <3)",
       "submittedBy": "Agent15",
       "addedAt": "2026-09-02",
-      "downloads": 797,
+      "downloads": 806,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -3965,7 +3965,7 @@
       ],
       "submittedBy": "bentrd",
       "addedAt": "2026-08-17",
-      "downloads": 270,
+      "downloads": 273,
       "installable": true,
       "unreviewed": [],
       "reviewed": true
@@ -4008,7 +4008,7 @@
       "description": "The complete Halloween expansion of Gambonanza, all in one modpack.\nIncludes contributions from:\n\nFRO_PWR\n- Zombie's Gambit\n- Headless Horseman's Gambit\n- Vampire's Gambit\n- Frankenstein's Gambit\n- Possession's Gambit\n- Back-stabber's Gambit\n- Doot's Gambit\n- Spider's Gambit\n- Skeleton's Gambit\n- Transylvania's Gambit\n- Slimer Hikarul\n- Drakula Botezzaro\n- Xenomorph Tal\n- HAL Mechagnus\n- GamBOOnanza Title\n- GamBOOnanza Tiles\n- Halloween Blood/Pumpkin Pieces\n- Point A Manager\n\nMinty:\n- Paranormal Activity's Gambit\n- Majora's Moon\n- W. D. Gaster\n- Grim Reaper\n- Kev Broclick Unblue\n- Mechagnus Untext\n\nMediumKey\n- Guardian Jawby\n\nBen\n- Gambit Creation API\n- The whole mod manager lol",
       "submittedBy": "Agent15",
       "addedAt": "2026-10-13",
-      "downloads": 367,
+      "downloads": 375,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -4030,7 +4030,7 @@
       "description": "No one's tried making a modpack with a resource pack in it yet. I want to test to confirm that it works",
       "submittedBy": "Agent15",
       "addedAt": "2026-10-13",
-      "downloads": 136,
+      "downloads": 138,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -4077,7 +4077,7 @@
       "description": "6 custom gambits themed around the road with varying abilities. Many of these involve taking advantage of FRO_PWR's PointAMngr.",
       "submittedBy": "Craftyman6",
       "addedAt": "2026-08-27",
-      "downloads": 410,
+      "downloads": 412,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
