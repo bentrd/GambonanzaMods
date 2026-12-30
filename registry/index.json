@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "frameworkRepo": "bentrd/GambonanzaMods",
-  "generatedAt": "2026-12-30T01:55:38.412Z",
+  "generatedAt": "2026-12-30T09:30:24.329Z",
   "count": 74,
   "releases": {
     "framework": {
@@ -330,7 +330,7 @@
       },
       "downloads": 108,
       "stars": 6,
-      "repoPushedAt": "2026-12-29T20:51:14Z",
+      "repoPushedAt": "2026-12-30T01:55:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -596,7 +596,7 @@
       },
       "downloads": 47,
       "stars": 6,
-      "repoPushedAt": "2026-12-29T20:51:14Z",
+      "repoPushedAt": "2026-12-30T01:55:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -807,7 +807,7 @@
         "manifestVersion": "1.0.2",
         "manifestAuthor": "Ben"
       },
-      "downloads": 26,
+      "downloads": 27,
       "stars": 0,
       "repoPushedAt": "2026-10-02T21:23:57Z",
       "license": "MIT",
@@ -966,7 +966,7 @@
       },
       "downloads": 117,
       "stars": 6,
-      "repoPushedAt": "2026-12-29T20:51:14Z",
+      "repoPushedAt": "2026-12-30T01:55:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -1277,7 +1277,7 @@
       },
       "downloads": 124,
       "stars": 6,
-      "repoPushedAt": "2026-12-29T20:51:14Z",
+      "repoPushedAt": "2026-12-30T01:55:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -1861,7 +1861,7 @@
       },
       "downloads": 77,
       "stars": 6,
-      "repoPushedAt": "2026-12-29T20:51:14Z",
+      "repoPushedAt": "2026-12-30T01:55:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -1990,7 +1990,7 @@
         "manifestVersion": "1.0.0",
         "manifestAuthor": "FRO_PWR"
       },
-      "downloads": 17,
+      "downloads": 18,
       "stars": 0,
       "repoPushedAt": "2026-11-11T21:44:58Z",
       "license": "MIT",
@@ -2125,7 +2125,7 @@
       },
       "downloads": 60,
       "stars": 6,
-      "repoPushedAt": "2026-12-29T20:51:14Z",
+      "repoPushedAt": "2026-12-30T01:55:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -3062,9 +3062,9 @@
         "manifestVersion": "1.1.0",
         "manifestAuthor": "TGM"
       },
-      "downloads": 69,
+      "downloads": 70,
       "stars": 6,
-      "repoPushedAt": "2026-12-29T20:51:14Z",
+      "repoPushedAt": "2026-12-30T01:55:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -3251,7 +3251,7 @@
       },
       "downloads": 10,
       "stars": 6,
-      "repoPushedAt": "2026-12-29T20:51:14Z",
+      "repoPushedAt": "2026-12-30T01:55:39Z",
       "license": "MIT",
       "archived": false
     },
@@ -3938,7 +3938,7 @@
       "description": "This is a collection of every gambit mod from the Gambit PWR_PACK repo as of 9/1/2026, As well as the Gambit API and Better Collection mods for compatibility and presentation (Thanks Ben <3)",
       "submittedBy": "Agent15",
       "addedAt": "2026-09-02",
-      "downloads": 806,
+      "downloads": 807,
       "installable": true,
       "unreviewed": [],
       "reviewed": false,
@@ -3965,7 +3965,7 @@
       ],
       "submittedBy": "bentrd",
       "addedAt": "2026-08-17",
-      "downloads": 273,
+      "downloads": 275,
       "installable": true,
       "unreviewed": [],
       "reviewed": true
